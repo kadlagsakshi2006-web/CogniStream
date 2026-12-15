@@ -43,3 +43,13 @@ Development Plan
 Project Status
 
 Initial project setup and folder structure completed.
+
+
+## Project Contribution
+
+This project focuses on developer productivity analytics.
+It helps analyze developer workflow, focus time, cognitive load,
+work patterns, and interruptions during software development.
+
+The project uses data analysis and visualization techniques
+to understand developer productivity and improve workflow insights.
