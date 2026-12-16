@@ -1,0 +1,14 @@
+
+event_id,user_id,channel,event_type,timestamp,message_length,is_notification
+1,dev_01,engineering,message,2026-12-15T09:05:00,84,false
+2,dev_01,engineering,message,2026-12-15T09:18:00,42,false
+3,dev_01,general,notification,2026-12-15T09:32:00,0,true
+4,dev_02,engineering,message,2026-12-15T09:40:00,105,false
+5,dev_01,support,notification,2026-12-15T10:02:00,0,true
+6,dev_01,engineering,message,2026-12-15T10:15:00,63,false
+7,dev_03,engineering,message,2026-12-15T10:27:00,91,false
+8,dev_01,general,notification,2026-12-15T10:45:00,0,true
+9,dev_02,support,message,2026-12-15T11:03:00,57,false
+10,dev_01,engineering,message,2026-12-15T11:20:00,72,false
+11,dev_03,general,notification,2026-12-15T11:36:00,0,true
+12,dev_01,engineering,message,2026-12-15T13:05:00,48,false
