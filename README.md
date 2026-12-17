@@ -53,3 +53,47 @@ work patterns, and interruptions during software development.
 
 The project uses data analysis and visualization techniques
 to understand developer productivity and improve workflow insights.
+
+# CogniStream – AI Cognitive Load Monitoring & Analytics
+
+## Project Overview
+CogniStream is an interactive analytics dashboard designed to monitor and analyze cognitive load and focus levels.
+
+## Technologies Used
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Plotly
+
+## Key Features
+1. Interactive Executive Dashboard
+2. Live Cognitive Load Simulation
+3. Cognitive Load Analysis
+4. Pattern Insights
+5. Decision Assistant
+6. CSV Dataset Upload
+7. Missing Value Analysis
+8. Statistical Summary
+9. Interactive Data Visualization
+10. Dataset Download
+
+## Dataset Analysis
+Users can upload CSV datasets and explore data previews, missing values, statistical summaries, histograms and correlation heatmaps.
+
+## How to Run
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## Project Status
+Development in Progress.
