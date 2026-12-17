@@ -1,0 +1,13 @@
+event_id	developer_id	timestamp	activity_type	file_name	project	duration_minutes	is_active
+1	dev_01	2026-12-16T09:00:00	file_open	main.py	CogniStream	5	TRUE
+2	dev_01	2026-12-16T09:05:00	coding	main.py	CogniStream	25	TRUE
+3	dev_01	2026-12-16T09:30:00	file_open	github_ingestion.py	CogniStream	3	TRUE
+4	dev_01	2026-12-16T09:33:00	coding	github_ingestion.py	CogniStream	20	TRUE
+5	dev_01	2026-12-16T09:53:00	idle	github_ingestion.py	CogniStream	8	FALSE
+6	dev_02	2026-12-16T10:00:00	coding	slack_ingestion.py	CogniStream	30	TRUE
+7	dev_02	2026-12-16T10:30:00	terminal	slack_ingestion.py	CogniStream	6	TRUE
+8	dev_01	2026-12-16T10:40:00	notification		CogniStream	1	FALSE
+9	dev_01	2026-12-16T10:41:00	coding	processing.py	CogniStream	18	TRUE
+10	dev_03	2026-12-16T11:00:00	file_open	README.md	CogniStream	4	TRUE
+11	dev_03	2026-12-16T11:04:00	coding	README.md	CogniStream	15	TRUE
+12	dev_02	2026-12-16T11:20:00	idle	slack_ingestion.py	CogniStream	10	FALSE
