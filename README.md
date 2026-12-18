@@ -97,3 +97,20 @@ streamlit run app.py
 
 ## Project Status
 Development in Progress.
+
+Project Documentation Update
+
+CogniStream is an AI-based Cognitive Load Monitoring and Analytics platform. It helps analyze cognitive performance, monitor cognitive load, and identify patterns through interactive dashboards.
+
+The project includes the following modules:
+
+- Dashboard
+- Live Simulation
+- Cognitive Analysis
+- Pattern Insights
+- Decision Assistant
+- Dataset Analysis
+
+The application is developed using Python, Streamlit, Pandas, NumPy, and Plotly.
+
+This update improves project documentation and provides a clear overview of the application's features and technologies.
