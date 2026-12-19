@@ -1,118 +1,65 @@
-CogniStream
+# CogniStream
 
-Developer Flow-State & Cognitive Load Analytics
+CogniStream is a Streamlit dashboard for exploring cognitive workload, focus, and stress measurements. It includes a reproducible synthetic-data demo, an interactive simulation, and a CSV upload workflow for descriptive analysis.
 
-Project Overview
+> **Project status:** internship demonstration/prototype. It does not connect to biometric sensors, run a trained AI model, or provide clinical or validated burnout assessments. Dashboard insights are descriptive and depend on the selected data.
 
-CogniStream is a developer productivity analytics project designed to understand developer focus time, work patterns, and interruptions during software development.
+## Features
 
-Objectives
+- **Dashboard:** headline summaries, interactive signal trends, and a load distribution view. Uses clearly labeled synthetic data until a valid CSV is uploaded.
+- **Live Simulation:** sliders for cognitive load, focus, and stress with threshold-based status feedback.
+- **Cognitive Analysis:** compare selected numeric fields, inspect rolling averages and distributions, and view descriptive statistics.
+- **Pattern Insights:** explore trends, scatter plots, a simple linear fit, Pearson correlation, and a numeric correlation matrix.
+- **Decision Assistant:** illustrative prompts based on fixed cognitive-load thresholds; not a predictive model.
+- **Dataset Analysis:** upload, validate, preview, summarize, visualize, and download a CSV. A valid upload is also used by the other analytics views for the current Streamlit session.
 
-- Monitor developer activities.
-- Analyze coding and focus time.
-- Identify interruptions and context switching.
-- Understand developer workflow patterns.
-- Present insights through an interactive dashboard.
+## Requirements
 
-Technologies Used
+- Python 3.10 or newer
+- Packages listed in `requirements.txt`
 
-- Python
-- Apache Airflow
-- ClickHouse
-- Polars
-- React.js
-- Tremor.js
+## Run locally
 
-Project Structure
-
-- data – Raw and processed activity data.
-- ingestion – Data extraction scripts.
-- airflow – Workflow scheduling.
-- processing – Data cleaning and transformation.
-- database – Database configurations.
-- frontend – Dashboard application.
-- docs – Project documentation.
-
-Development Plan
-
-- Week 1: API Ingestion and UI Scaffolding.
-- Week 2: Data Modeling and Base Dashboard.
-- Week 3: Flow-State Logic and Friction Analytics.
-- Week 4: API Integration and Dashboard Refinement.
-
-Project Status
-
-Initial project setup and folder structure completed.
-
-
-## Project Contribution
-
-This project focuses on developer productivity analytics.
-It helps analyze developer workflow, focus time, cognitive load,
-work patterns, and interruptions during software development.
-
-The project uses data analysis and visualization techniques
-to understand developer productivity and improve workflow insights.
-
-# CogniStream – AI Cognitive Load Monitoring & Analytics
-
-## Project Overview
-CogniStream is an interactive analytics dashboard designed to monitor and analyze cognitive load and focus levels.
-
-## Technologies Used
-- Python
-- Streamlit
-- Pandas
-- NumPy
-- Plotly
-
-## Key Features
-1. Interactive Executive Dashboard
-2. Live Cognitive Load Simulation
-3. Cognitive Load Analysis
-4. Pattern Insights
-5. Decision Assistant
-6. CSV Dataset Upload
-7. Missing Value Analysis
-8. Statistical Summary
-9. Interactive Data Visualization
-10. Dataset Download
-
-## Dataset Analysis
-Users can upload CSV datasets and explore data previews, missing values, statistical summaries, histograms and correlation heatmaps.
-
-## How to Run
-
-Install dependencies:
+From this repository directory:
 
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
 ```
 
-Run the application:
+Activate the environment, then install dependencies and start Streamlit:
 
 ```bash
+python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Project Status
-Development in Progress.
+Streamlit prints a local URL in the terminal. The dashboard starts with deterministic synthetic example data; use **Dataset Analysis** to load a CSV.
 
-Project Documentation Update
+## CSV format and validation
 
-CogniStream is an AI-based Cognitive Load Monitoring and Analytics platform. It helps analyze cognitive performance, monitor cognitive load, and identify patterns through interactive dashboards.
+- CSV files must be **10 MB or smaller** and encoded as UTF-8 (a UTF-8 BOM is also accepted).
+- The first row must contain non-empty, unique column names. Empty, unnamed, or duplicate columns are rejected.
+- At least one data row is required. Missing values are reported and omitted from the relevant chart or statistic.
+- Numeric fields are available for histograms, comparisons, and correlation views. Date/time columns are parsed when their names include `date`, `time`, or `timestamp` and at least 80% of their values parse successfully.
+- Values outside 0–100 produce a note so users can confirm units; they are not automatically clipped or changed.
+- Cognitive metric summaries are recognized from common names such as `Cognitive Load`, `Load`, `Workload`, `Focus`, and `Stress`. Other numeric columns remain explorable as generic signals.
 
-The project includes the following modules:
+Uploaded data is held in Streamlit session state while the session is active and can be cleared from the sidebar. The app does not persist uploads to a database.
 
-- Dashboard
-- Live Simulation
-- Cognitive Analysis
-- Pattern Insights
-- Decision Assistant
-- Dataset Analysis
+## Project layout
 
-The application is developed using Python, Streamlit, Pandas, NumPy, and Plotly.
+```text
+CogniStream/
+├── app.py             # Streamlit application and analytics views
+├── requirements.txt   # Python dependencies
+├── README.md          # Setup, features, and data notes
+├── assets/            # Reserved for dashboard assets (currently empty)
+├── data/              # Reserved for example datasets (currently empty)
+├── pages/             # Reserved for future multipage modules (currently empty)
+├── reports/           # Reserved for generated reports (currently empty)
+└── src/               # Reserved for future reusable modules (currently empty)
+```
 
-This update improves project documentation and provides a clear overview of the application's features and technologies.
+## Limitations and next steps
 
-Updated README documentation with project features, objectives, technology stack, and module descriptions for CogniStream AI Analytics.
+This prototype uses simple descriptive statistics and fixed thresholds. It has no real-time ingestion, user accounts, database, model training, model evaluation, or alert delivery. Before using it for research or operational decisions, define and validate the measurements, collection protocol, consent and privacy handling, model/threshold performance, and appropriate review process.
