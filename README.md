@@ -114,3 +114,5 @@ The project includes the following modules:
 The application is developed using Python, Streamlit, Pandas, NumPy, and Plotly.
 
 This update improves project documentation and provides a clear overview of the application's features and technologies.
+
+Updated README documentation with project features, objectives, technology stack, and module descriptions for CogniStream AI Analytics.
