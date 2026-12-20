@@ -63,3 +63,8 @@ CogniStream/
 ## Limitations and next steps
 
 This prototype uses simple descriptive statistics and fixed thresholds. It has no real-time ingestion, user accounts, database, model training, model evaluation, or alert delivery. Before using it for research or operational decisions, define and validate the measurements, collection protocol, consent and privacy handling, model/threshold performance, and appropriate review process.
+
+
+## Project Development Update
+
+CogniStream is an AI-based cognitive load monitoring and analytics platform developed using Python and Streamlit. The project provides interactive modules such as Dashboard, Live Simulation, Cognitive Analysis, Pattern Insights, Decision Assistant, and Dataset Analysis. It helps users explore cognitive data through visualizations, statistical analysis, and meaningful insights. The platform also includes data validation, CSV file handling, trend analysis, and interactive charts to make data analysis easier and more effective. Continuous improvements are being made to enhance the user interface, functionality, and overall user experience.
