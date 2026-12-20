@@ -1,0 +1,15 @@
+services:
+  airflow:
+    image: apache/airflow:2.10.5
+    container_name: cognistream-airflow
+    command: standalone
+    ports:
+      - "8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+    volumes:
+      - ./airflow:/opt/airflow/dags
+      - ./ingestion:/opt/airflow/ingestion
+      - ./data:/opt/airflow/data
+    restart: unless-stopped
