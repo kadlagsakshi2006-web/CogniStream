@@ -13,3 +13,13 @@ services:
       - ./ingestion:/opt/airflow/ingestion
       - ./data:/opt/airflow/data
     restart: unless-stopped
+
+  clickhouse:
+    image: clickhouse/clickhouse-server:24.8
+    container_name: cognistream-clickhouse
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    volumes:
+      - ./database/clickhouse:/var/lib/clickhouse
+    restart: unless-stopped

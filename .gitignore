@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local project files
+.vscode/
+database/clickhouse/
+airflow/docker-compose.yaml
