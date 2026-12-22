@@ -43,3 +43,12 @@ Project Structure
 Conclusion
 
 CogniStream aims to provide an interactive platform for understanding cognitive workload through data analysis and visualization.
+
+## Dashboard Insights
+
+The AtmoSync dashboard provides useful insights through interactive charts and visualizations.
+
+- Displays important project metrics.
+- Helps analyze weather-related data.
+- Provides graphical representation of key insights.
+- Makes data analysis easier through a user-friendly dashboard.
