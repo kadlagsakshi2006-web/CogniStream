@@ -1,0 +1,25 @@
+{
+    "project": "CogniStream",
+    "dashboard_title": "Developer Productivity Dashboard",
+    "productivity_metrics": {
+        "Total GitHub Events": 13.0,
+        "Total Flow Sessions": 3.0,
+        "Total Flow Time (minutes)": 183.0,
+        "Deep Flow Sessions": 3.0,
+        "Total Interruptions": 9.0,
+        "Average Interruption Gap (minutes)": 485.0
+    },
+    "flow_analytics": {
+        "total_sessions": 3,
+        "total_flow_minutes": 183.0,
+        "average_flow_minutes": 61.0,
+        "developer_count": 2
+    },
+    "interruption_analytics": {
+        "total_interruptions": 9,
+        "average_gap_minutes": 485.0,
+        "interruption_types": {
+            "Long Activity Gap": 9
+        }
+    }
+}
